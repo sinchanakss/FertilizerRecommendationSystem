@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Fertilizer Recommendation</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🌱 Fertilizer Recommendation</h1>
+
+    <label for="crop">Crop</label>
+    <select id="crop">
+      <option value="">--Select--</option>
+      <option value="Rice">Rice</option>
+      <option value="Wheat">Wheat</option>
+      <option value="Maize">Maize</option>
+      <option value="Sugarcane">Sugarcane</option>
+      <option value="Cotton">Cotton</option>
+    </select>
+
+    <label for="soil">Soil</label>
+    <select id="soil">
+      <option value="">--Select--</option>
+      <option value="Clay">Clay</option>
+      <option value="Loamy">Loamy</option>
+      <option value="Sandy">Sandy</option>
+      <option value="Black">Black</option>
+    </select>
+
+    <label for="temperature">Temperature (°C)</label>
+    <select id="temperature">
+      <option value="">--Select--</option>
+      <option value="20">20</option>
+      <option value="25">25</option>
+      <option value="30">30</option>
+      <option value="32">32</option>
+      <option value="35">35</option>
+    </select>
+
+    <button id="recommendBtn">Get Recommendation</button>
+
+    <div id="result" style="margin-top:18px;"></div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
