@@ -1,108 +1,71 @@
 body {
-  font-family: "Poppins", sans-serif;
-  background: linear-gradient(135deg, #81c784, #4caf50);
-  color: #333;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 100vh;
-  margin: 0;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: #e8f5e9;
 }
 
+/* ⭐ FIXED NAVBAR HEIGHT + CLICK PROBLEM ⭐ */
+.navbar {
+    background: #2e7d32;
+    padding: 15px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;    /* <-- FIX: gives navbar a stable height */
+}
+
+.navbar a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* ⭐ FIX CONTENT OVERLAP */
 .container {
-  background: #fff;
-  border-radius: 20px;
-  padding: 40px;
-  width: 400px;
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
-  text-align: center;
-}
-
-h1 {
-  margin-top: 0;
-  color: #2e7d32;
-  font-size: 1.8rem;
-}
-
-.subtitle {
-  color: #555;
-  font-size: 0.9rem;
-  margin-bottom: 20px;
-}
-
-.card {
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
-}
-
-.form-group {
-  text-align: left;
-}
-
-label {
-  display: block;
-  font-weight: 600;
-  margin-bottom: 5px;
-}
-
-select, input {
-  width: 100%;
-  padding: 10px;
-  border: 2px solid #c8e6c9;
-  border-radius: 10px;
-  font-size: 1rem;
-  transition: 0.3s;
-}
-
-select:focus, input:focus {
-  border-color: #4caf50;
-  outline: none;
-  box-shadow: 0 0 5px rgba(76, 175, 80, 0.4);
+    width: 450px;
+    background: white;
+    margin: 100px auto 40px auto;  /* PUSH DOWN CONTENT BELOW NAVBAR */
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #bdbdbd;
 }
 
 button {
-  background: #4caf50;
-  color: white;
-  border: none;
-  padding: 12px;
-  font-size: 1rem;
-  border-radius: 10px;
-  cursor: pointer;
-  transition: 0.3s;
+    background: #2e7d32;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 12px;
+    font-size: 16px;
 }
 
 button:hover {
-  background: #43a047;
-  transform: scale(1.05);
+    background: #1b5e20;
 }
 
-.result-card {
-  margin-top: 25px;
-  background: #f1f8e9;
-  padding: 20px;
-  border-radius: 10px;
-  box-shadow: inset 0 0 10px rgba(76, 175, 80, 0.1);
-  animation: fadeIn 0.5s ease-in-out;
+select, input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: 1px solid #bdbdbd;
+    font-size: 15px;
 }
 
-.result-card h3 {
-  color: #2e7d32;
-}
-
-.result-card ul {
-  list-style-type: none;
-  padding: 0;
-}
-
-.result-card li {
-  background: #c8e6c9;
-  margin: 5px 0;
-  padding: 8px;
-  border-radius: 8px;
-}
-
-@keyframes fadeIn {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: translateY(0); }
+#result, #organic {
+    background: #c8e6c9;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 8px;
+    font-weight: bold;
 }

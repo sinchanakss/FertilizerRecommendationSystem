@@ -1,48 +1,93 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="utf-8" />
-  <title>Fertilizer Recommendation</title>
-  <link rel="stylesheet" href="css/style.css" />
+    <title>Fertilizer Recommendation</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <div class="container">
-    <h1>🌱 Fertilizer Recommendation</h1>
 
-    <label for="crop">Crop</label>
+<div class="navbar">
+    <div><b>🌱 Fertilizer System</b></div>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="recommend.html">Recommend</a>
+        <a href="organic.html">Organic</a>
+        <a href="about.html">About</a>
+    </div>
+</div>
+
+<div class="container">
+    <h2>Fertilizer Recommendation</h2>
+
+    <label>Crop Type</label>
     <select id="crop">
-      <option value="">--Select--</option>
-      <option value="Rice">Rice</option>
-      <option value="Wheat">Wheat</option>
-      <option value="Maize">Maize</option>
-      <option value="Sugarcane">Sugarcane</option>
-      <option value="Cotton">Cotton</option>
+        <option value="">--Select--</option>
+        <option value="Rice">Rice</option>
+        <option value="Wheat">Wheat</option>
+        <option value="Maize">Maize</option>
+        <option value="Sugarcane">Sugarcane</option>
+        <option value="Cotton">Cotton</option>
     </select>
 
-    <label for="soil">Soil</label>
+    <label>Soil Type</label>
     <select id="soil">
-      <option value="">--Select--</option>
-      <option value="Clay">Clay</option>
-      <option value="Loamy">Loamy</option>
-      <option value="Sandy">Sandy</option>
-      <option value="Black">Black</option>
+        <option value="">--Select--</option>
+        <option value="Clay">Clay</option>
+        <option value="Sandy">Sandy</option>
+        <option value="Loamy">Loamy</option>
+        <option value="Black">Black</option>
     </select>
 
-    <label for="temperature">Temperature (°C)</label>
-    <select id="temperature">
-      <option value="">--Select--</option>
-      <option value="20">20</option>
-      <option value="25">25</option>
-      <option value="30">30</option>
-      <option value="32">32</option>
-      <option value="35">35</option>
+    <label>Climate</label>
+    <select id="climate">
+        <option value="">--Select--</option>
+        <option value="Rainy">Rainy</option>
+        <option value="Dry">Dry</option>
+        <option value="Humid">Humid</option>
     </select>
 
-    <button id="recommendBtn">Get Recommendation</button>
+    <label>Temperature (°C)</label>
+    <input type="number" id="temperature" placeholder="Enter temperature">
 
-    <div id="result" style="margin-top:18px;"></div>
-  </div>
+    <!-- ⭐ SHOW IDEAL CONDITIONS BELOW TEMPERATURE ⭐ -->
+    <div id="cropInfo" style="
+        margin-top:15px;
+        background:#e3f2fd;
+        padding:12px;
+        border-radius:8px;
+        font-weight:bold;
+        display:none;">
+    </div>
 
-  <script src="js/script.js"></script>
+    <!-- ⭐ SHOW FERTILIZER FOR EACH GROWTH STAGE ⭐ -->
+    <div id="growthStages" style="
+        margin-top:15px;
+        background:#fff3e0;
+        padding:12px;
+        border-radius:8px;
+        font-weight:bold;
+        display:none;">
+    </div>
+
+    <!-- Climate Warning -->
+    <div id="climateWarning" style="
+        margin-top:10px;
+        background:#ffccbc;
+        padding:10px;
+        border-radius:6px;
+        font-weight:bold;
+        display:none;
+        color:#d84315;">
+    </div>
+
+    <button onclick="getRecommendation()">Get Recommendation</button>
+
+    <div id="result"></div>
+    <div id="organic"></div>
+
+</div>
+
+<script src="script.js"></script>
+
 </body>
 </html>
